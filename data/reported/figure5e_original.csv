@@ -1,0 +1,31 @@
+"Trait","DGWAS_ID","Tissue","Prioritized_genes","Trait_total_n"
+"Depression","DGWAS-5560","Whole blood",25,387
+"Sleep disorders","DGWAS-120","Whole blood",12,195
+"Anxiety disorders","DGWAS-166","Whole blood",1,95
+"Depression","DGWAS-5560","Thyroid",25,387
+"Sleep disorders","DGWAS-120","Thyroid",7,195
+"Anxiety disorders","DGWAS-166","Thyroid",23,95
+"Depression","DGWAS-5560","Nerve tibial",24,387
+"Sleep disorders","DGWAS-120","Nerve tibial",4,195
+"Anxiety disorders","DGWAS-166","Nerve tibial",4,95
+"Depression","DGWAS-5560","Adipose visceral omentum",18,387
+"Sleep disorders","DGWAS-120","Adipose visceral omentum",1,195
+"Anxiety disorders","DGWAS-166","Adipose visceral omentum",10,95
+"Depression","DGWAS-5560","Artery tibial",14,387
+"Sleep disorders","DGWAS-120","Artery tibial",11,195
+"Anxiety disorders","DGWAS-166","Artery tibial",2,95
+"Depression","DGWAS-5560","Muscle skeletal",14,387
+"Sleep disorders","DGWAS-120","Muscle skeletal",7,195
+"Anxiety disorders","DGWAS-166","Muscle skeletal",9,95
+"Depression","DGWAS-5560","Esophagus mucosa",6,387
+"Sleep disorders","DGWAS-120","Esophagus mucosa",12,195
+"Anxiety disorders","DGWAS-166","Esophagus mucosa",4,95
+"Depression","DGWAS-5560","Esophagus muscularis",12,387
+"Sleep disorders","DGWAS-120","Esophagus muscularis",8,195
+"Anxiety disorders","DGWAS-166","Esophagus muscularis",4,95
+"Depression","DGWAS-5560","Esophagus GE junction",12,387
+"Sleep disorders","DGWAS-120","Esophagus GE junction",8,195
+"Anxiety disorders","DGWAS-166","Esophagus GE junction",2,95
+"Depression","DGWAS-5560","Pancreas",15,387
+"Sleep disorders","DGWAS-120","Pancreas",6,195
+"Anxiety disorders","DGWAS-166","Pancreas",0,95

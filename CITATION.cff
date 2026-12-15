@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the associated manuscript when publication details are available; this citation record should be reviewed by all authors."
+type: software
+title: "Integrative genetic analysis of gastroesophageal reflux disease and psychiatric disorders: original article code"
+authors:
+  - family-names: Naseer
+    given-names: Qais Ahmad
+  - family-names: Zheng
+    given-names: Xiao
+  - family-names: Che
+    given-names: Xiaohui
+  - family-names: Hussain
+    given-names: Abid
+  - family-names: Shaheen
+    given-names: Sana
+  - family-names: Pan
+    given-names: Jianbo
