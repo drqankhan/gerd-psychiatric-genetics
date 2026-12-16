@@ -1,18 +1,24 @@
-# Local paths, data, credentials and generated outputs are never staged.
+# Local configuration, restricted inputs and generated outputs stay off GitHub.
 /config/paths.local.R
-/data/*
-!/data/reported/
-/data/reported/*
-!/data/reported/figure3_input_sha256.csv
-!/data/reported/figure3a_original.csv
-!/data/reported/figure3a_original_leave_one_out.csv
-!/data/reported/figure4_original_global.csv
-!/data/reported/figure4_original_heritability.csv
-!/data/reported/figure5abc_original_metrics.csv
-!/data/reported/figure5d_original.csv
-!/data/reported/figure5e_original.csv
-!/data/reported/figure5f_original_summary.csv
+/data/
 /outputs/
+/01_Source_Data/*
+!/01_Source_Data/README.md
+!/01_Source_Data/Reported_results/
+/01_Source_Data/Reported_results/*
+!/01_Source_Data/Reported_results/figure2_original.csv
+!/01_Source_Data/Reported_results/figure3_input_sha256.csv
+!/01_Source_Data/Reported_results/figure3a_original.csv
+!/01_Source_Data/Reported_results/figure3a_original_leave_one_out.csv
+!/01_Source_Data/Reported_results/figure4_original_global.csv
+!/01_Source_Data/Reported_results/figure4_original_heritability.csv
+!/01_Source_Data/Reported_results/figure5abc_original_metrics.csv
+!/01_Source_Data/Reported_results/figure5d_original.csv
+!/01_Source_Data/Reported_results/figure5e_original.csv
+!/01_Source_Data/Reported_results/figure5f_original_summary.csv
+/04_Main_Figures/Local_reference/
+/07_Supplementary_Tables/Local_reference/
+/08_Results/generated/
 *.RData
 *.rds
 *.Rhistory
