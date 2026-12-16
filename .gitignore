@@ -3,9 +3,12 @@
 /data/*
 !/data/reported/
 /data/reported/*
+!/data/reported/figure3_input_sha256.csv
 !/data/reported/figure3a_original.csv
+!/data/reported/figure3a_original_leave_one_out.csv
 !/data/reported/figure4_original_global.csv
 !/data/reported/figure4_original_heritability.csv
+!/data/reported/figure5abc_original_metrics.csv
 !/data/reported/figure5d_original.csv
 !/data/reported/figure5e_original.csv
 !/data/reported/figure5f_original_summary.csv

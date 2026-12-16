@@ -1,0 +1,4 @@
+dataset_id,display_trait,gwas_leads_500kb,mtag_leads_500kb,gwas_mean_chi2_rounded,mtag_mean_chi2_rounded
+DGWAS-5560,Depression (broad),14,58,1.41,1.65
+DGWAS-4096,Sleep disorders,9,46,1.39,1.69
+DGWAS-7100,Anxiety disorders,0,61,1.11,1.71
