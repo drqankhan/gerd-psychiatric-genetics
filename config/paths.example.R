@@ -2,6 +2,7 @@
 # Use forward slashes even on Windows. The original source files are read-only.
 study_paths <- list(
   article_root = "C:/path/to/Reconstruction the article",
+  eps_root = "C:/path/to/Epidemiology and Psychiatric Sciences",
   figures_root = "C:/path/to/Final article/Figures",
   initial_draft_root = "C:/path/to/Initial Draft",
   z_data_root = "Z:/cxh",
