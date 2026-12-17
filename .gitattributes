@@ -2,4 +2,4 @@
 *.R text eol=lf
 *.csv text eol=lf
 *.md text eol=lf
-09_Documentation/Historical_R/*.R -text
+code/original/*.R -text

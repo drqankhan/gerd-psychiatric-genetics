@@ -1,6 +1,6 @@
 # Original-article reconstruction entry point. Run from the repository root.
 # This does not execute unverified historical drivers or inferred analyses.
-source("02_Data_Processing/00_config.R")
+source("code/config.R")
 original_workflow_plan <- function() {
   data.frame(order = seq_len(12),
     step = c("Locate authorised source data", "Cohort and Cox models", "Original bidirectional MR", "Original mediation analysis", "Global and local genetics", "Original MTAG", "Fine-mapping and colocalisation", "SMR", "Redraw Figures 2 and 3a", "Redraw Figure 4 global values", "Redraw Figure 5d/e", "Supplementary figures and tables"),
@@ -15,16 +15,16 @@ run_all <- function(paths = read_study_config(), run_name = NULL) {
   if (file.exists(run_dir)) stop("Run directory exists; choose a fresh name: ", run_dir, call. = FALSE)
   if (!dir.create(run_dir, recursive = TRUE, showWarnings = FALSE)) stop("Cannot create run directory.", call. = FALSE)
   paths$output_root <- run_dir
-  source("02_Data_Processing/01_check_original_inputs.R", local = FALSE)
+  source("code/inputs.R", local = FALSE)
   input_status <- check_original_inputs(paths)
   write.csv(input_status, file.path(run_dir, "input_status.csv"), row.names = FALSE)
   # Replots are created from saved original aggregate values, not newly fitted models.
   tasks <- list(
-    figure2 = c("04_Main_Figures/40_plot_original_cohort_figure.R", "plot_original_cohort_figure"),
-    figure3a = c("04_Main_Figures/31_plot_original_mr_figure.R", "plot_original_mr"),
-    figure4_global = c("04_Main_Figures/37_plot_original_figure4_global.R", "plot_original_global_genetics"),
-    figure5d = c("04_Main_Figures/33_plot_original_figure5d.R", "plot_original_figure5d"),
-    figure5e = c("04_Main_Figures/36_plot_original_figure5e.R", "plot_original_figure5e")
+    figure2 = c("code/figures/figure2.R", "plot_original_cohort_figure"),
+    figure3a = c("code/figures/figure3.R", "plot_original_mr"),
+    figure4_global = c("code/figures/figure4.R", "plot_original_global_genetics"),
+    figure5d = c("code/figures/figure5_markers.R", "plot_original_figure5d"),
+    figure5e = c("code/figures/figure5_tissues.R", "plot_original_figure5e")
   )
   records <- list()
   for (name in names(tasks)) {
@@ -49,7 +49,7 @@ run_all <- function(paths = read_study_config(), run_name = NULL) {
   plotted <- character(); figure5_error <- NULL
   if (any(available & identity != "MISMATCH")) {
     tryCatch({
-      source("04_Main_Figures/39_original_mtag_plot_adapted.R", local = FALSE)
+      source("code/figures/figure5_mtag.R", local = FALSE)
       plotted <- run_original_figure5_plot(plot_paths, output_dir = file.path(run_dir, "Figure5_original_source"))
     }, error = function(e) figure5_error <<- conditionMessage(e))
   }
@@ -65,7 +65,7 @@ run_all <- function(paths = read_study_config(), run_name = NULL) {
     records[[paste0("figure5_", ids[i])]] <- data.frame(component = paste0("figure5_", ids[i]), status = status, detail = detail)
   }
   remaining <- c("cohort_and_cox", "bidirectional_MR_models", "mediation_models", "local_genetics", "historical_MTAG_models", "fine_mapping_and_colocalisation_models", "SMR_models", "supplementary_figures_and_tables")
-  for (name in remaining) records[[name]] <- data.frame(component = name, status = "NOT_RUN_UNVERIFIED_INPUT_OR_DRIVER", detail = "See 09_Documentation/reproducibility_report.md and artifact mappings.")
+  for (name in remaining) records[[name]] <- data.frame(component = name, status = "NOT_RUN_UNVERIFIED_INPUT_OR_DRIVER", detail = "See docs/reproducibility.md and artifact mappings.")
   result <- do.call(rbind, records); rownames(result) <- NULL
   write.csv(result, file.path(run_dir, "execution_status.csv"), row.names = FALSE)
   message("Results and status: ", run_dir)

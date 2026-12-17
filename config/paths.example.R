@@ -8,7 +8,7 @@ study_paths <- list(
   z_data_root = "Z:/cxh",
   gtex_root = "Z:/Kahn",
   ukb_raw_root = "C:/path/to/UK Biobank raw data",
-  original_figure3a = "01_Source_Data/Reported_results/figure3a_original.csv",
+  original_figure3a = "data/figure3.csv",
   original_figure5de = "C:/path/to/Figure6d_6e_source_data.xlsx",
   original_coloc_root = "C:/path/to/Coloc/result1",
   original_mtag = c(
@@ -16,5 +16,5 @@ study_paths <- list(
     `DGWAS-4096` = "",  # Missing: add its historical trait_2 file if recovered.
     `DGWAS-7100` = ""   # Missing: add its historical trait_2 file if recovered.
   ),
-  output_root = "08_Results/generated"
+  output_root = "results"
 )
