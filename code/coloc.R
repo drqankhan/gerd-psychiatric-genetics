@@ -1,5 +1,3 @@
-# Validate the three saved original coloc summaries and SNP-level posterior tables.
-# This reads previous outputs; it does not refit coloc or establish causal sharing.
 source("code/config.R")
 check_original_coloc <- function(paths = read_study_config()) {
   ids <- c("DGWAS-5560", "DGWAS-4096", "DGWAS-7100"); expected_marker <- c("rs12062845", "rs773108", "rs4421623")
